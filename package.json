@@ -15,7 +15,8 @@
 		"format": "oxfmt",
 		"lint": "oxlint",
 		"check": "oxfmt && oxlint --fix",
-		"osv-scan": "osv-scanner ."
+		"osv-scan": "osv-scanner .",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"ws": "^8.23.0"
